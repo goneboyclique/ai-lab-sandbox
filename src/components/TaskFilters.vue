@@ -20,7 +20,7 @@ defineExpose({ focusSelected })
       type="button"
       class="tab"
       :class="{ 'tab--active': model === option.value }"
-      :aria-pressed="String(model === option.value)"
+      :aria-pressed="model === option.value"
       @click="model = option.value"
     >
       {{ option.label }}
